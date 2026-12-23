@@ -17,7 +17,11 @@ The project uses:
 - `public` to make methods accessible to other classes.
 
 3. Screenshots
-![Program Output](docs/screenshots/output.png)
+
+
+![Screenshot 1](docs/screenshots/Скриншот%202026-12-23%20181909.png)
+
+![Screenshot 2](docs/screenshots/Скриншот%202026-12-23%20181926.png)
 
 
 4.Reflection
